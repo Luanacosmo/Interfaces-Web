@@ -1,35 +1,36 @@
 body{
-    font-family: 'Trebuchet MS', Arial, sans-serif;
-    background-color: #f4f4f4;
-    margin: 40px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f2f2;
 }
+
 h1{
+    color: #1a237e;
     text-align: center;
-    color: #333;
+    text-transform: uppercase;
 }
+
 h2{
-    color: #444;
-    margin-bottom: 10px;
+    color: #0d47a1;
+    text-decoration: underline;
 }
+
 mark{
-    background-color: #cfe2ff;
-    padding: 5px 10px;
-    border-radius: 5px;
+    background-color: #bbdefb;
 }
+
+li{
+    color: #333333;
+    font-size: 16px;
+}
+
+ul{
+    list-style-type: square;
+}
+
 .caixa{
     background-color: white;
-    padding: 20px;
-    border-radius: 8px;
-    list-style-type: square;
-    box-shadow: 0px 2px 6px rgba(0,0,0,0.1);
 }
-li{
-    margin: 6px 0;
-    color: #333;
-}
-hr{
-    border: none;
-    height: 1px;
-    background-color: #ccc;
-    margin: 25px 0;
+
+b{
+    color: #0d47a1;
 }
