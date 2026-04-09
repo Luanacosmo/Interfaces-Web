@@ -1,0 +1,87 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #e6eef7;
+    font-size: 16px;
+}
+
+.cabecalho{
+    background-color: #d9e6f2;
+    height: 35vh;
+    text-align: center;
+}
+
+.cabecalho-conteudo{
+    position: relative;
+    top: 5vh;
+}
+
+.foto-perfil{
+    width: 8rem;
+    height: 8rem;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 0.8em;
+    border: 0.2em solid #0a3d62;
+}
+
+/* NOME */
+.cabecalho-conteudo h1{
+    font-size: 2.5rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2em;
+    color: #0a3d62;
+    margin: 0;
+}
+
+.cabecalho-conteudo h1 mark{
+    background: none;
+    color: #0a3d62;
+}
+
+main{
+    width: 80vw;
+    max-width: 54rem;
+    margin: 2em auto;
+}
+
+.caixa{
+    background-color: white;
+    padding: 1.2em;
+    margin-bottom: 1.5em;
+    border-left: 0.4em solid #0a3d62;
+    box-shadow: 0 0.2em 0.5em rgba(0,0,0,0.1);
+}
+
+/* TITULOS */
+.caixa h2{
+    font-size: 1.4rem;
+    border-bottom: 0.1em solid #d6e4f0;
+    color: #0a3d62;
+    padding-bottom: 0.4em;
+    margin-top: 0;
+}
+
+.caixa ul{
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.caixa li{
+    padding: 0.4em 0;
+    border-bottom: 0.05em solid #eee;
+    font-size: 1rem;
+}
+
+.caixa li:last-child{
+    border-bottom: none;
+}
+
+.rodape{
+    color: white;
+    background-color: #0a3d62;
+    text-align: center;
+    padding: 1em;
+    font-size: 0.9rem;
+}
