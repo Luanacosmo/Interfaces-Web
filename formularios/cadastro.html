@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Cadastro</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="card">
+
+    <form autocomplete="off">
+
+        <!-- PERSONAL -->
+        <div class="section">
+            <h3>Personal Data</h3>
+
+            <div class="grid">
+                <div class="input-group">
+                    <i class="fa fa-user"></i>
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-id-card"></i>
+                    <input type="text" placeholder="CPF" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-calendar"></i>
+                    <input type="date" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-phone"></i>
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-lock"></i>
+                    <input type="password" placeholder="Password" required>
+                </div>
+            </div>
+        </div>
+
+        <!-- ADDRESS -->
+        <div class="section">
+            <h3>Address</h3>
+
+            <div class="grid">
+                <div class="input-group">
+                    <i class="fa fa-location-dot"></i>
+                    <input type="text" placeholder="ZIP Code (CEP)" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-road"></i>
+                    <input type="text" placeholder="Street" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-map"></i>
+                    <input type="text" placeholder="State" required>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-city"></i>
+                    <input type="text" placeholder="City" required>
+                </div>
+            </div>
+        </div>
+
+        <!-- PROFESSIONAL -->
+        <div class="section">
+            <h3>Professional Data</h3>
+
+            <div class="grid">
+                <div class="input-group">
+                    <i class="fa fa-building"></i>
+                    <input type="text" placeholder="Company">
+                </div>
+
+                <div class="input-group">
+                    <i class="fa fa-briefcase"></i>
+                    <input type="text" placeholder="Job Title">
+                </div>
+
+                <div class="input-group full">
+                    <i class="fa fa-briefcase"></i>
+                    <input type="text" placeholder="Job Title">
+                </div>
+
+                <div class="input-group full">
+                    <i class="fa-brands fa-linkedin"></i>
+                    <input type="text" placeholder="LinkedIn_URL">
+                </div>
+            </div>
+        </div>
+
+        <button class="btn">Create Account</button>
+
+    </form>
+
+</div>
+
+</body>
+</html>
